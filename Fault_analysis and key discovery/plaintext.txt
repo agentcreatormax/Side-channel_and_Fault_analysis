@@ -1,0 +1,7 @@
+# Plaintext
+# This is the plaintext that was encrypted to produce correct_ct.txt
+# Use this to verify your recovered key: AES(plaintext, K0) == correct_ct
+
+# ASCII : Symmetric share 
+# Hex   : 53 79 6D 6D 65 74 72 69 63 20 73 68 61 72 65 20
+# Bytes : [83, 121, 109, 109, 101, 116, 114, 105, 99, 32, 115, 104, 97, 114, 101, 32]

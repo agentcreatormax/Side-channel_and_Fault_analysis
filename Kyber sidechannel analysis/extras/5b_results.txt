@@ -1,0 +1,7 @@
+CPA on Montgomery intermediates (HW leakage model)
+====================================================
+intermediate | top1_matches | avg_rank | median_rank | avg_correct_peak | time_sec
+         m2 |            0/64  |  1576.08 |     1462.50 |         0.062265 |   19.63
+         m1 |            0/64  |  1662.66 |     1466.00 |         0.060946 |   19.71
+         m0 |            0/64  |  1780.47 |     1728.50 |         0.060946 |   20.54
+         m3 |            0/64  |  1810.36 |     1842.50 |         0.060270 |   19.40
